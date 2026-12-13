@@ -89,29 +89,29 @@ References:
 
 ## Module 5. Laplace transform and inverse Laplace transform
 
-1. Fundamentals
-   - Definition
-   - Sufficient conditions for existence
-2. Transform
+1. Laplace transform
    - Elementary functions
    - Linearity
    - Piecewise-continuous functions
    - Differentiation of functions
    - Integration of functions
-3. Inverse transform
+2. Inverse Laplace transform
    - Elementary functions
    - Linearity
-4. Translation theorems
+3. Translation theorems
    - $s$-shifting
    - $t$-shifting
      - Heaviside (unit step) function
      - Piecewise functions
-5. Other properties
+4. Other properties
    - Differentiation of transforms
    - Integration of transforms
-   - Convolution theorem
    - Transform of integrals
    - Dirac delta (unit impulse) function
+   - Convolution
+5. Applications
+   - Second-order RLC electric circuits
+   - Mass-spring-damper systems
 
 References:
 
