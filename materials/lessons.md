@@ -1,6 +1,6 @@
 # Lessons
 
-*Last updated 23 November 2026*
+*Last updated 13 December 2026*
 
 ## Module 1. Introduction to ordinary differential equations (ODEs)
 
@@ -77,7 +77,7 @@ References:
    - Method of variation of parameters
 5. Euler-Cauchy equations
 6. Applications
-   - Mass-spring systems
+   - Mass-spring-damper systems
    - Second-order RLC electric circuits
    - Bernoulli-Euler theory of beam deflection
 
